@@ -240,7 +240,7 @@ function importBlock(ui: AppController) {
   if (!ui.cloud) {
     return h("p", { class: "muted", text: "L'import vers un compte apparaît après une connexion Firebase." });
   }
-  const username = input("dylan");
+  const username = input("");
   const password = h("input", { attrs: { type: "password", autocomplete: "current-password" } });
   const file = h("input", { attrs: { type: "file", accept: "application/json,.json" } });
   const replace = h("input", { attrs: { type: "checkbox" } });

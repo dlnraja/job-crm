@@ -6,7 +6,7 @@ The repository is public. Do not commit `data.json` or any other plaintext expor
 
 ## Opening the committed vault
 
-`data/data.enc.json` is ciphertext. It does **not** open with the fictional demo password. The local screen asks for the identifiant and password that were used when that file was encrypted. For this vault the identifiant is `dylan`. A wrong pair shows "Identifiants incorrects." and nothing else.
+`data/data.enc.json` is ciphertext. It does **not** open with the fictional demo password. The local screen asks for the identifiant and password that were used when that file was encrypted. For this vault, use the identifiant chosen when the file was encrypted. A wrong pair shows "Identifiants incorrects." and nothing else.
 
 `scripts/demo-data.mjs` is a separate fictional seed (Phare & Cie and similar). It is not the committed vault. To build a throwaway file from it:
 
@@ -43,7 +43,7 @@ After changing data in the browser, use **Exporter JSON chiffré** and commit th
 
 ## Accounts, Gmail, letters
 
-With no Firebase config, the site stays in local-vault mode. The committed file opens with identifiant `dylan` and the passphrase used to encrypt it, not with the fictional demo password.
+With no Firebase config, the site stays in local-vault mode. The committed file opens with the identifiant and passphrase used to encrypt it, not with the fictional demo password.
 
 One-time cloud setup (Firebase Spark, Google OAuth client, Firestore rules, authorized domain) is in [`docs/SETUP.md`](docs/SETUP.md). The public web config is in `public/firebase-config.json`. The public Gmail OAuth client id (no secret) is in `public/google-config.json`. Rules: `firestore.rules`.
 

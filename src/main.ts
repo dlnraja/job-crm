@@ -43,7 +43,7 @@ class CrmApp implements AppController {
     salt: string;
     iterations: number;
   } | null = null;
-  private usernameDraft = "dylan";
+  private usernameDraft = "";
   private loginError = "";
   private busy = false;
   private banner = "";
@@ -642,7 +642,7 @@ class CrmApp implements AppController {
       this.loginError ? h("p", { class: "error", text: this.loginError, attrs: { role: "alert" } }) : null,
       h("p", {
         class: "demo-note",
-        text: "Le coffre publié s'ouvre avec l'identifiant dylan et le mot de passe choisi au chiffrement. Un autre couple n'affiche rien.",
+        text: "Le coffre publié s'ouvre avec l'identifiant et le mot de passe choisi au chiffrement. Un autre couple n'affiche rien.",
       }),
     ]);
     form.addEventListener("submit", (event) => {
